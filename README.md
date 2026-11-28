@@ -4,7 +4,7 @@ Aplicativo mobile desenvolvido em **React Native**, utilizando a plataforma **Ex
 
 ## Sobre o projeto
 
-O Meu Localizador é um aplicativo que permite ao usuário consultar sua localização atual por meio do GPS do dispositivo.
+O NexMap é um aplicativo que permite ao usuário consultar sua localização atual por meio do GPS do dispositivo.
 
 O aplicativo apresenta as coordenadas geográficas, consulta o endereço aproximado e mantém um histórico das localizações consultadas durante a utilização.
 
