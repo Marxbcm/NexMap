@@ -1,4 +1,4 @@
-# 📍 Meu Localizador
+# 📍 NexMap
 
 Aplicativo mobile desenvolvido em **React Native**, utilizando a plataforma **Expo Snack** e a tecnologia de geolocalização.
 
